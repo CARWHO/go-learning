@@ -1,0 +1,14 @@
+- Library used for printing/ displaying (?) formatted text 
+- Fmt = format
+  
+	- Syntax:
+		- Println (prints to terminal w/o format verbs (%v, %d, etc)). fmt.Println("Test:", var)
+		- PrintF (prints to terminal w/ format verbs). fmt.Printf("Test: %v", var)
+		- SprintF (returns a string w/ format verbs). fmt.SprintF("Test: %v", var)
+	- Internal var syntax:
+		- %v: auto type detect
+		- %d: integer
+		- %s: string
+		- %t: type/ bool (?)
+		- %f: float
+	- Conversions like string() and []byte() can be done to shift into string or byte format in fmt.Print statements. 

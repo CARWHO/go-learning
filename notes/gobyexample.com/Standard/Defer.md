@@ -1,0 +1,1 @@
+- Used to run something you want ran at the end of func execution. E.g. a reading or writing a file with [[OS]] or a [[Time]] delay.

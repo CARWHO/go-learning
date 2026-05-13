@@ -1,0 +1,8 @@
+- [x] https://gobyexample.com/
+	- [x] goLang writeup based on gobyexample
+		- [Standard](C:\workspace\Personal\goLang\Standard)
+		- [Packages](C:\workspace\Personal\goLang\Packages)
+		- [General](obsidian://open?vault=goLang&file=General%2C%20terminology)
+- [x] Let's go! book
+	- [x] goLang writeup based on Let's go! book
+		- [Brain dump](obsidian://open?vault=goLang&file=goLang%2Fletsgo%2FBrain%20dump)

@@ -1,0 +1,1 @@
+- Package used to provides a way to detect cancellation, propagation. Its how we tell routines: "Stop, the user cancelled the request."
